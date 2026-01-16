@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Calculadora de Conta</title>
+</head>
+<body>
+    <main class="container">
+        <h1>Calcule sua divisão de conta!</h1>
+
+        <label for="valor_conta" class="lbl" id="lblvalor">Valor da conta:</label>
+        <div class="input-box">
+            <input type="number" id="valor" name="valor" placeholder="Digite o valor da conta..."></input><br>
+        </div>
+        <!--valor da conta-->
+
+        <label for="num_pessoa" class="lbl" id="lblnump">Divisão por pessoa:</label>
+        <div class="input-box">
+            <input type="number" id="numpessoa" name="numpessoa" placeholder="Digite o n° de pessoas..."></input><br>
+        </div> <!--numero de pessoas-->
+
+        <div class="radio-check">
+            <label for="taxa">Taxa de serviço</label>
+            <input type="radio" value="sim" name="taxa_servico"> <label>Sim</label></input>
+            <input type="radio" value="nao" name="taxa_servico"> <label>Não</label></input><br>
+        </div> <!--taxa de serviço-->
+
+        <div class="radio-check">
+            <label for="couvert_art">Couvert Artistico</label>
+            <input type="radio" value="sim" name="couvert"> <label>Sim</label></input>
+            <input type="radio" value="nao" name="couvert"> <label>Não</label></input><br>
+        </div> <!--couvert-->
+
+        <div class="custom-select-container">
+            <div class="select-button" id="select-btn">
+                <span id="selected-value">Escolha o método...</span>
+                <i class="setinha">▼</i>
+            </div>
+            <ul class="select-options" id="select-options">
+                <li data-value="dinheiro">Dinheiro</li>
+                <li data-value="pix">PIX</li>
+                <li data-value="debito">Cartão de débito + 2%</li>
+                <li data-value="credito">Cartão de crédito + 4%</li>
+            </ul>
+            <input type="hidden" id="metodo_pagamento" value="">
+        </div>
+
+       
+        <button type="button" onclick="calcular()" class="btn-calcular">Calcular</button><br>
+     
+
+        <div class="resultado">
+            <label for="Resultado">Resultado:</label><label id="valor-resultado" for="result"></label>
+        </div> <!--resultado-->
+    </main>
+    <script src="script.js"></script>
+
+
+</body>
+</html>
